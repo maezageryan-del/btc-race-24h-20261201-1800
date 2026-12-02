@@ -33,8 +33,8 @@
 //     batch 1) and against even-DCA copies, at zero measured cost:
 //     dev +$28.18 vs +$28.40 for even slices starting on the same bar.
 //
-// Measured (simulator, new 24h dev window):
-//   dev 24h net PnL +$28.18, 9 trades, max drawdown 1.94%
+// Measured (grade-local --driver process, the authority):
+//   dev 24h net PnL +$28.17, 9 trades, 0 rejected, max drawdown 1.94%
 //   Reversed-tape stress (a down day): -$30.37, as expected for a long-only
 //   core; the race outcome rides the unseen 24h drift like every other
 //   long-biased entrant. On a flat/down day every long-biased entrant loses

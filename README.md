@@ -22,7 +22,7 @@ process`:
 
 | Strategy | Dev net PnL | Trades | Max DD |
 | --- | --- | --- | --- |
-| Nine-slice staggered core (this bot) | **+$28.18** | 9 | 1.94% |
+| Nine-slice staggered core (this bot) | **+$28.17** | 9 | 1.94% |
 | Even 10×$100 core | +$29.71 | 10 | 1.94% |
 | Buy-and-hold (all-in bar 1) | +$25.26 | 1 | 1.94% |
 | 4h bot config: core $800 + $110 dip-rip sleeve | +$21.59 | 58 | 1.69% |
